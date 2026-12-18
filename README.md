@@ -24,8 +24,8 @@ Some antivirus products call WinDivert a "hack tool", and Roblox may treat both 
 
 | Version | File | SHA-256 | VirusTotal |
 | --- | --- | --- | --- |
-| 1.0.0.38 | KlesLwR_Setup.exe (installer, the download above) | `d49e859d16164cb355f35a53a7851862508e008407431a306dcc7ffe9deaf5ad` | [0 detections](https://www.virustotal.com/gui/file/d49e859d16164cb355f35a53a7851862508e008407431a306dcc7ffe9deaf5ad) |
-| 1.0.0.38 | KlesLwR.exe (portable app, what the in-app updater downloads) | `6917a3888f2f4912887270b0f1f7606d715d5d41112fdc0bec3ed2397568428e` | [0 detections](https://www.virustotal.com/gui/file/6917a3888f2f4912887270b0f1f7606d715d5d41112fdc0bec3ed2397568428e) |
+| 1.0.0.45 | KlesLwR_Setup.exe (installer, the download above) | `ed5361d21e2bf83b69d69076f918714c51531bec2afabedd094c2959b19b14be` | [0 detections](https://www.virustotal.com/gui/file/ed5361d21e2bf83b69d69076f918714c51531bec2afabedd094c2959b19b14be) |
+| 1.0.0.45 | KlesLwR.exe (portable app, what the in-app updater downloads) | `e6e75ec41942b030f5a454486ef90267999504e48d503dc21734b11ddefa9e6c` | [1 detection](https://www.virustotal.com/gui/file/e6e75ec41942b030f5a454486ef90267999504e48d503dc21734b11ddefa9e6c) (Trapmine, low ML score) |
 
 In PowerShell: `Get-FileHash .\KlesLwR_Setup.exe -Algorithm SHA256` (or `.\KlesLwR.exe` for the portable app)
 
