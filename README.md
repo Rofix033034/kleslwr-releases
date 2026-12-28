@@ -24,8 +24,8 @@ Some antivirus products call WinDivert a "hack tool", and Roblox may treat both 
 
 | Version | File | SHA-256 | VirusTotal |
 | --- | --- | --- | --- |
-| 1.0.0.51 | KlesLwR_Setup.exe (installer, the download above) | `72300c0984a400eefb5ef62f7e8728a98b12ae8e30c194e1db7d090e0181de9b` | [0 detections](https://www.virustotal.com/gui/file/72300c0984a400eefb5ef62f7e8728a98b12ae8e30c194e1db7d090e0181de9b) |
-| 1.0.0.51 | KlesLwR.exe (portable app, what the in-app updater downloads) | `2fc092de73adc4ef81cbb3de7392536e38a3276f7aa39c6d06062b0bf7da151a` | [0 detections](https://www.virustotal.com/gui/file/2fc092de73adc4ef81cbb3de7392536e38a3276f7aa39c6d06062b0bf7da151a) |
+| 1.0.0.52 | KlesLwR_Setup.exe (installer, the download above) | `b68101dda5e73fc30a2e5392c2fc945d69784aa75b6cce886de81f03612f56d2` | [0 detections](https://www.virustotal.com/gui/file/b68101dda5e73fc30a2e5392c2fc945d69784aa75b6cce886de81f03612f56d2) |
+| 1.0.0.52 | KlesLwR.exe (portable app, what the in-app updater downloads) | `acd93bfcfdedec0d5e54b33855e6fb3d72d7286e3296e37a594863ccc0a28d82` | [0 detections](https://www.virustotal.com/gui/file/acd93bfcfdedec0d5e54b33855e6fb3d72d7286e3296e37a594863ccc0a28d82) |
 
 In PowerShell: `Get-FileHash .\KlesLwR_Setup.exe -Algorithm SHA256` (or `.\KlesLwR.exe` for the portable app)
 
